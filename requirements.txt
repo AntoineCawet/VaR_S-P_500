@@ -1,0 +1,21 @@
+# var_sp500 - VaR Analysis on S&P 500
+# Python dependencies
+
+# Data fetching
+yfinance>=0.2.36
+
+# Data manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Statistics
+scipy>=1.10.0
+
+# Visualization
+plotly>=5.18.0
+
+# Dashboard
+streamlit>=1.30.0
+
+# Utilities
+python-dateutil>=2.8.0
